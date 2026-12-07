@@ -1,0 +1,11 @@
+name = "jsp-000465-compactness-disproof"
+version = "0.1.0"
+defaultTargets = ["Jsp000465"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.31.0"
+
+[[lean_lib]]
+name = "Jsp000465"
